@@ -1,0 +1,20 @@
+{
+  "name": "deluthium-oracle-contracts",
+  "version": "1.0.0",
+  "description": "DeluthiumOracle smart contracts for 1inch spot-price-aggregator",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "deploy:bsc": "hardhat run deploy/DeluthiumOracle.deploy.js --network bsc",
+    "deploy:bsc-testnet": "hardhat run deploy/DeluthiumOracle.deploy.js --network bscTestnet",
+    "deploy:base": "hardhat run deploy/DeluthiumOracle.deploy.js --network base",
+    "deploy:base-sepolia": "hardhat run deploy/DeluthiumOracle.deploy.js --network baseSepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.1",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.19.0"
+  }
+}
